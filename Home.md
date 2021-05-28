@@ -1,4 +1,7 @@
 # Relevant Papers
+- Jan Bessai ; Tzu-Chun Chen ; Andrej Dudenhefner ; Boris Düdder ; Ugo de'Liguoro et al. - Mixin Composition Synthesis based on Intersection Types
+lmcs:4160 - Logical Methods in Computer Science, February 27, 2018, Volume 14, Issue 1 
+  - https://doi.org/10.23638/LMCS-14(1:18)2018
 - Jan Bessai, George Heineman, Boris Düdder: Covariant Conversions (CoCo): A Design Pattern for Type-Safe Modular Software Evolution in Object-Oriented Systems. In 35th European Conference on Object-Oriented Programming (ECOOP 2021). Schloss Dagstuhl-Leibniz-Zentrum fuer Informatik, 2021.
   - Preprint: [coco.pdf](../blob/main/literature/coco.pdf)
   - Artifacts: https://github.com/JanBessai/ecoop2021artifacts
