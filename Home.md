@@ -3,7 +3,7 @@
 
 Jan Bessai, George Heineman, Boris Düdder: Covariant Conversions (CoCo): A Design Pattern for Type-Safe Modular Software Evolution in Object-Oriented Systems. In 35th European Conference on Object-Oriented Programming (ECOOP 2021). Schloss Dagstuhl-Leibniz-Zentrum fuer Informatik, 2021.
 
-- Preprint: [coco.pdf](../../blob/main/literature/coco.pdf)
+- Preprint: [coco.pdf](../blob/main/literature/coco.pdf)
 - Artifacts: https://github.com/JanBessai/ecoop2021artifacts
 
 Java & Lambda: a Featherweight Story
